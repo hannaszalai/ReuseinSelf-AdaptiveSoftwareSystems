@@ -1,5 +1,0 @@
-﻿StudyID,Phase,Decision,Notes
-S1,Title/Abstract,Include,Matches scope
-S2,Title/Abstract,Exclude,Outside domain
-S2,Full-text,Exclude,Hardware-focused only
-S3,Full-text,Include,Primary architecture study

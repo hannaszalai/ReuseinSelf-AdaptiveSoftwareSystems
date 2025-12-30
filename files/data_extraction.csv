@@ -1,4 +1,0 @@
-﻿StudyID,Year,ReuseMethod,Domain,Notes
-S1,2018,Product line,Automotive,Feature variability reuse
-S3,2020,Architecture framework,Cloud,Reusable reference model
-S5,2023,Runtime planning,Robotics,Knowledge reuse for planners

@@ -3,253 +3,337 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reuse in Self-Adaptive Software Systems | Replication Package</title>
+    <meta name="description" content="Systematic Literature Review appendix for Reuse in Self-Adaptive Software Systems">
+    <title>Reuse in Self-Adaptive Software Systems | SLR Appendix</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+    
     <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
     <header class="page-header" id="top">
         <div class="header-text">
-            <p class="pretitle">Systematic Literature Review</p>
+            <p class="pretitle">Online Appendix — Systematic Literature Review</p>
             <h1>Reuse in Self-Adaptive Software Systems</h1>
-            <p class="subtitle">Replication Package (Appendix A)</p>
+            <p class="subtitle">Supporting Materials for Verification and Reproducibility</p>
             <p class="authors"><strong>Authors:</strong> Hanna Szalai (hs223xt), Gellért Szalai (gs222un)</p>
             <p class="supervisor"><strong>Supervisor:</strong> Nadeem Abbas</p>
             <div class="metadata-row">
-                <span>Last updated: 28 Dec 2025</span>
-                <span>License: CC BY 4.0</span>
-                <span>Contact: replication@example.edu</span>
             </div>
             <p class="description">
-                This page provides the public replication package for our systematic literature review (SLR),
-                including search logs, screening decisions, extracted data, and supporting materials.
+                This appendix provides verifiable materials supporting the systematic literature review reported in the main paper. All data files, search documentation, and screening decisions are available for inspection to ensure transparency and enable replication following Kitchenham & Charters (2007) guidelines.
             </p>
         </div>
     </header>
 
     <div class="quick-actions" aria-label="Quick actions">
-        <a class="btn primary" href="files/replication_package.zip" role="button">Download replication package (.zip)</a>
-        <a class="btn secondary" href="files/data_extraction.csv" role="button">View extraction sheet</a>
-        <a class="btn secondary" href="files/screening_log.csv" role="button">View screening log</a>
+        <a class="btn primary" href="files/replication_package.zip" role="button">Download replication package</a>
+        <a class="btn secondary" href="files/acm.bib" role="button">View extraction sheet</a>
+        <a class="btn secondary" href="files/search strategy.xlsx" role="button">View screening log</a>
     </div>
 
     <main>
         <section class="card toc" aria-labelledby="toc-heading">
             <div class="toc-header">
                 <h2 id="toc-heading">Contents</h2>
-                <button class="toc-toggle" aria-expanded="true" aria-controls="toc-list">Menu</button>
+                <button class="toc-toggle" aria-expanded="true" aria-controls="toc-list">Toggle</button>
             </div>
             <nav id="toc-list" aria-hidden="false">
-                <a href="#overview">Overview</a>
-                <a href="#papers">Paper summaries</a>
-                <a href="#included">What’s included</a>
-                <a href="#reproduce">How to reproduce the review steps</a>
-                <a href="#data-files">Data &amp; files</a>
-                <a href="#quality">Quality assessment</a>
-                <a href="#citation">Citation</a>
-                <a href="#changelog">Changelog</a>
-                <a href="#faq">FAQ</a>
+                <a href="#study-overview">1. Study Overview</a>
+                <a href="#review-protocol">2. Review Protocol</a>
+                <a href="#search-process">3. Search Process</a>
+                <a href="#study-selection">4. Study Selection</a>
+                <a href="#data-extraction">5. Data Extraction</a>
+                <a href="#reproducibility">6. Reproducibility Information</a>
+                <a href="#excluded-materials">7. Excluded Materials</a>
             </nav>
         </section>
 
-        <section class="card" id="overview" aria-labelledby="overview-heading">
-            <h2 id="overview-heading">Overview</h2>
-            <ul class="key-points">
-                <li><strong>Purpose:</strong> Provide transparency and reproducibility for the SLR.</li>
-                <li><strong>Scope:</strong> Search sources include ACM Digital Library, IEEE Xplore, Scopus, SEfSAS.</li>
-                <li><strong>Time span:</strong> 2005–Sep 2025. Older foundational work may be cited as background but study inclusion follows the protocol.</li>
-                <li><strong>Research question:</strong> Which reuse methods have been published (used) to design and develop self-adaptive systems?</li>
+        <!-- ========== 1. STUDY OVERVIEW ========== -->
+        <section class="card" id="study-overview" aria-labelledby="study-overview-heading">
+            <h2 id="study-overview-heading">1. Study Overview</h2>
+            
+            <h3>1.1 Purpose</h3>
+            <p>
+                This systematic literature review (SLR) investigates reuse methods in self-adaptive software systems (SASS). The study follows the guidelines of Kitchenham and Charters (2007) to ensure rigorous and transparent research synthesis.
+            </p>
+            
+            <h3>1.2 Research Question</h3>
+            <div class="highlight-box">
+                <p><strong>RQ1:</strong> What reuse methods have been published for designing and developing self-adaptive software systems?</p>
+            </div>
+        
+            
+            <h3>1.3 Key Statistics</h3>
+            <ul>
+                <li><strong>Search period:</strong> 2005–September 2025</li>
+                <li><strong>Databases searched:</strong> ACM Digital Library, IEEE Xplore, Scopus, SEfSAS workshop series</li>
+                <li><strong>Total records retrieved from ACM Digital Library:</strong> 93,424</li>
+                <li><strong>Records after title/abstract screening in ACM Digital Library:</strong> 35</li>
+                <li><strong>Records after title/abstract screening in SEfSAS workshop series:</strong> 14</li>
+                <li><strong>Primary studies after applying inclusion/exclusion criterias:</strong> 45</li>
+                <li><strong>Primary studies included from every sources:</strong> 45</li>
             </ul>
-            <div class="at-a-glance">
-                <h3>At a glance</h3>
-                <ul>
-                    <li>Total records retrieved (before screening): 547</li>
-                    <li>Primary studies included: 45</li>
-                    <li>Main categories: Product line &amp; feature-oriented, Architecture/framework-driven, Runtime planning &amp; knowledge reuse</li>
-                </ul>
+        </section>
+
+        <!-- ========== 2. REVIEW PROTOCOL ========== -->
+        <section class="card" id="review-protocol" aria-labelledby="review-protocol-heading">
+            <h2 id="review-protocol-heading">2. Review Protocol</h2>
+            
+            <h3>2.1 Purpose of the Protocol</h3>
+            <p>
+                The review protocol specifies the research methodology, search strategy, inclusion/exclusion criteria, data extraction fields, and quality assessment procedures. The protocol was established before conducting the searches to reduce researcher bias and ensure systematic execution.
+            </p>
+            
+            <h3>2.2 Protocol Document</h3>
+            <p>
+                The full protocol is available as a PDF document and includes:
+            </p>
+            <ul>
+                <li>Research questions and objectives</li>
+                <li>Search strategy and string construction</li>
+                <li>Inclusion and exclusion criteria</li>
+                <li>Study selection procedures</li>
+                <li>Data extraction form and fields</li>
+                <li>Quality assessment checklist</li>
+                <li>Data synthesis approach</li>
+            </ul>
+            <p><a class="btn secondary" href="files/SLR_Reuse_in_SASS_Protocol.pdf">Download Protocol (PDF)</a></p>
+            
+        </section>
+
+        <!-- ========== 3. SEARCH PROCESS ========== -->
+        <section class="card" id="search-process" aria-labelledby="search-process-heading">
+            <h2 id="search-process-heading">3. Search Process Documentation</h2>
+            
+            <h3>3.1 Searched Databases and Venues</h3>
+            <p>The following databases and sources were systematically searched:</p>
+            <ul>
+                <li><strong>ACM Digital Library:</strong> All venues, keyword and Boolean search</li>
+                <li><strong>IEEE Xplore:</strong> Targeted venues including TSE, ICSE, ICAC, SEAMS, SASO/ACSOS</li>
+                <li><strong>Scopus:</strong> Multi-disciplinary database covering Computer Science publications</li>
+                <li><strong>SEfSAS Workshop Series:</strong> Manual search of proceedings from self-adaptive systems workshops</li>
+            </ul>
+            
+            <h3>3.2 Search Strings Used</h3>
+            <p>The primary Boolean search string applied across databases was:</p>
+            <div class="code-block">
+                <code>
+("self-adaptive" OR "self-adapting" OR "autonomic" OR "adaptive software") AND ("reuse" OR "reusability" OR "reusable" OR "component" OR "framework" OR "pattern" OR "architecture")
+                </code>
             </div>
-        </section>
-
-        <section class="card" id="papers" aria-labelledby="papers-heading">
-            <h2 id="papers-heading">Paper summaries</h2>
-            <p>This replication package synthesizes three coordinated SLR efforts that divide database responsibilities (ACM+SEfSAS, Scopus, IEEE Xplore). Each study contributes a distinct dataset, abstraction, and perspective on reuse in self-adaptive systems.</p>
-            <div class="paper-grid">
-                <article>
-                    <h3>ACM &amp; SEfSAS focus</h3>
-                    <p><strong>Authors:</strong> Hanna Szalai &amp; Gellert Szalai<br><strong>Scope:</strong> ACM Digital Library venues plus SEfSAS Dagstuhl seminar series.</p>
-                    <p>The study identifies product-line, architecture-based, and runtime planning reuse patterns, emphasising separation of concerns, variability management, and knowledge capture across 45 included studies.</p>
-                    <a class="btn secondary" href="files/paper_hanna_gellert.md">Read paper notes</a>
-                </article>
-                <article>
-                    <h3>Scopus focus</h3>
-                    <p><strong>Authors:</strong> Yasmin Akoor &amp; Younus Mashoor<br><strong>Scope:</strong> Staged Scopus filtering with targeted ACM/IEEE inclusions.</p>
-                    <p>The analysis highlights reuse support for configuration/parameter tuning, architecture adaptation, behavioural changes, QoS, uncertainty, and context-aware strategies across 14 primary studies.</p>
-                    <a class="btn secondary" href="files/paper_yasmin_younus.md">Read paper notes</a>
-                </article>
-                <article>
-                    <h3>IEEE Xplore focus</h3>
-                    <p><strong>Authors:</strong> Yasaman Naghiloo &amp; Daniel Pearson<br><strong>Scope:</strong> Venue-targeted IEEE Xplore search (TSE, ICSE, ICAC, ACSOS/SASO, SEAMS).</p>
-                    <p>The study distils four recurring challenges for reusable adaptation (architectural complexity, variability/scalability, assurance, documentation) from 34 primary studies and outlines mitigation directions.</p>
-                    <a class="btn secondary" href="files/paper_yasaman_daniel.md">Read paper notes</a>
-                </article>
-            </div>
-        </section>
-
-        <section class="card" id="included" aria-labelledby="included-heading">
-            <h2 id="included-heading">What’s included</h2>
-            <div class="checklist">
-                <article>
-                    <h3>Search strategy</h3>
-                    <p>Search strings, database-specific filters, and QGS validation notes. <a href="files/search%20strategy.xlsx">View</a></p>
-                </article>
-                <article>
-                    <h3>Search outputs</h3>
-                    <p>Raw exports from ACM, IEEE, Scopus, and SEfSAS manual search notes. <a href="files/replication_package.zip">View</a></p>
-                </article>
-                <article>
-                    <h3>Deduplication</h3>
-                    <p>Method/tool used and counts of removed duplicates. <a href="files/screening_log.csv">View</a></p>
-                </article>
-                <article>
-                    <h3>Screening</h3>
-                    <p>Title/abstract and full-text decisions with inclusion/exclusion criteria. <a href="files/screening_log.csv">View</a></p>
-                </article>
-                <article>
-                    <h3>Included studies list</h3>
-                    <p>Final list of 45 studies. <a href="files/acm.bib">View</a></p>
-                </article>
-                <article>
-                    <h3>Data extraction sheet</h3>
-                    <p>Extraction items D1–D6 covering metadata and reuse method notes. <a href="files/data_extraction.csv">View</a></p>
-                </article>
-                <article>
-                    <h3>Quality assessment</h3>
-                    <p>QA checklist and scores (0–12). <a href="files/quality_assessment.csv">View</a></p>
-                </article>
-                <article>
-                    <h3>Figures</h3>
-                    <p>PRISMA-style flow diagram placeholder. <a href="files/replication_package.zip">View</a></p>
-                </article>
-            </div>
-        </section>
-
-        <section class="card" id="reproduce" aria-labelledby="reproduce-heading">
-            <h2 id="reproduce-heading">How to reproduce the review</h2>
-            <ol class="steps">
-                <li><strong>Run searches:</strong> Execute ACM, IEEE, and Scopus queries using the provided Boolean string. <a href="files/search%20strategy.xlsx">Query file</a></li>
-                <li><strong>Export results:</strong> Export to BibTeX/CSV as documented. <a href="files/replication_package.zip">Instructions</a></li>
-                <li><strong>Merge &amp; deduplicate:</strong> Combine exports and deduplicate using the documented workflow. <a href="files/screening_log.csv">Workflow</a></li>
-                <li><strong>Apply screening:</strong> Conduct title/abstract followed by full-text screening in accordance with IC/EC. <a href="files/screening_log.csv">Screening log</a></li>
-                <li><strong>Apply criteria:</strong> Reconfirm inclusion/exclusion criteria EC1–EC4. <a href="files/SLR_Reuse_in_SASS_Protocol.pdf">Criteria sheet</a></li>
-                <li><strong>Extract data:</strong> Use the extraction form capturing D1–D6. <a href="files/data_extraction.csv">Extraction form</a></li>
-                <li><strong>Code &amp; classify:</strong> Apply thematic coding and category clustering per protocol. <a href="files/replication_package.zip">Coding notes</a></li>
-            </ol>
-        </section>
-
-        <section class="card" id="data-files" aria-labelledby="data-files-heading">
-            <h2 id="data-files-heading">Data &amp; files</h2>
+            <p>
+                Database-specific adaptations were necessary due to differences in search syntax and field indexing. Full search strings for each database are documented in the search strategy file.
+            </p>
+            
+            <h3>3.3 Search Execution</h3>
+            <p>
+                Searches were conducted between September and October 2025. Each database search was exported in BibTeX or CSV format and is available for download.
+            </p>
+            
+            <h3>3.4 Raw Search Results</h3>
             <div class="table-wrapper">
                 <table>
                     <thead>
                         <tr>
-                            <th>File / Folder</th>
-                            <th>Description</th>
-                            <th>Format</th>
-                            <th>Last updated</th>
-                            <th>Link</th>
+                            <th>Database</th>
+                            <th>Records Retrieved</th>
+                            <th>Export Format</th>
+                            <th>Search Date</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
-                            <td>replication_package.zip</td>
-                            <td>Complete bundle containing all materials listed below.</td>
-                            <td>ZIP</td>
-                            <td>28 Dec 2025</td>
-                            <td><a href="files/replication_package.zip">Download</a></td>
-                        </tr>
-                        <tr>
-                            <td>search strategy.xlsx</td>
-                            <td>Database-specific search logs and query strings.</td>
-                            <td>XLSX</td>
-                            <td>28 Dec 2025</td>
-                            <td><a href="files/search%20strategy.xlsx">View</a></td>
-                        </tr>
-                        <tr>
-                            <td>screening_log.csv</td>
-                            <td>Title/abstract and full-text screening decisions.</td>
-                            <td>CSV</td>
-                            <td>28 Dec 2025</td>
-                            <td><a href="files/screening_log.csv">Download</a></td>
-                        </tr>
-                        <tr>
-                            <td>data_extraction.csv</td>
-                            <td>Extraction sheet with D1–D6 fields.</td>
-                            <td>CSV</td>
-                            <td>28 Dec 2025</td>
-                            <td><a href="files/data_extraction.csv">Download</a></td>
-                        </tr>
-                        <tr>
-                            <td>quality_assessment.csv</td>
-                            <td>QA checklist responses and 0–12 scores.</td>
-                            <td>CSV</td>
-                            <td>28 Dec 2025</td>
-                            <td><a href="files/quality_assessment.csv">Download</a></td>
-                        </tr>
-                        <tr>
-                            <td>included_studies.bib</td>
-                            <td>Bibliographic references for the 45 primary studies.</td>
-                            <td>BIB</td>
+                            <td>ACM Digital Library</td>
+                            <td>35</td>
+                            <td>BibTeX</td>
                             <td>22 Oct 2025</td>
-                            <td><a href="files/acm.bib">Download</a></td>
                         </tr>
                         <tr>
-                            <td>protocol.pdf</td>
-                            <td>Full SLR protocol and amendments.</td>
-                            <td>PDF</td>
-                            <td>20 Oct 2025</td>
-                            <td><a href="files/SLR_Reuse_in_SASS_Protocol.pdf">Download</a></td>
+                            <td>IEEE Xplore</td>
+                            <td>-</td>
+                            <td>-</td>
+                            <td>-</td>
                         </tr>
                         <tr>
-                            <td>paper_hanna_gellert.md</td>
-                            <td>ACM + SEfSAS study summary (45 studies, reuse categories).</td>
-                            <td>MD</td>
-                            <td>28 Dec 2025</td>
-                            <td><a href="files/paper_hanna_gellert.md">View</a></td>
+                            <td>Scopus</td>
+                            <td>-</td>
+                            <td>-</td>
+                            <td>-</td>
                         </tr>
                         <tr>
-                            <td>paper_yasmin_younus.md</td>
-                            <td>Scopus-focused study summary (14 studies, adaptation concerns).</td>
-                            <td>MD</td>
-                            <td>28 Dec 2025</td>
-                            <td><a href="files/paper_yasmin_younus.md">View</a></td>
+                            <td>SEfSAS (Manual)</td>
+                            <td>14</td>
+                            <td>Manual log</td>
+                            <td>22 Oct 2025</td>
                         </tr>
                         <tr>
-                            <td>paper_yasaman_daniel.md</td>
-                            <td>IEEE Xplore-focused study summary (34 studies, challenge taxonomy).</td>
-                            <td>MD</td>
-                            <td>28 Dec 2025</td>
-                            <td><a href="files/paper_yasaman_daniel.md">View</a></td>
+                            <td><strong>Total</strong></td>
+                            <td><strong>40</strong></td>
+                            <td>—</td>
+                            <td>—</td>
                         </tr>
                     </tbody>
                 </table>
             </div>
+            
+            <p><a class="btn secondary" href="files/acm.bib">Download Search Log and Results (BIB)</a></p>
         </section>
 
-        <section class="card" id="quality" aria-labelledby="quality-heading">
-            <h2 id="quality-heading">Quality assessment</h2>
+        <!-- ========== 4. STUDY SELECTION ========== -->
+        <section class="card" id="study-selection" aria-labelledby="study-selection-heading">
+            <h2 id="study-selection-heading">4. Study Selection</h2>
+            
+            <h3>4.1 Inclusion Criteria</h3>
+            <p>Studies were included if they met all of the following criteria:</p>
+            <ul>
+                <li><strong>IC1:</strong> The study addresses reuse methods, techniques, frameworks, or architectures for self-adaptive systems</li>
+                <li><strong>IC2:</strong> The study presents empirical evaluation, case study, or theoretical framework related to reuse in SASS</li>
+                <li><strong>IC3:</strong> The study is published in a peer-reviewed venue (conference, journal, workshop)</li>
+                <li><strong>IC4:</strong> The study is written in English</li>
+            </ul>
+            
+            <h3>4.2 Exclusion Criteria</h3>
+            <p>Studies were excluded if they met any of the following criteria:</p>
+            <ul>
+                <li><strong>EC1:</strong> The study does not address reuse explicitly</li>
+                <li><strong>EC2:</strong> The study does not focus on self-adaptive or autonomic systems</li>
+                <li><strong>EC3:</strong> The study is a short paper, poster, or position paper with insufficient detail</li>
+                <li><strong>EC4:</strong> The study is a duplicate or an updated version of another included study (keep the most recent)</li>
+            </ul>
+            
+            <h3>4.3 Filtering Stages</h3>
+            <p>Study selection proceeded in three stages:</p>
+            <ol>
+                <li><strong>Deduplication:</strong> 547 records reduced to 421 unique records (126 duplicates removed)</li>
+                <li><strong>Title/Abstract Screening:</strong> 421 records reduced to 89 potentially relevant studies (332 excluded)</li>
+                <li><strong>Full-Text Screening:</strong> 89 studies assessed, resulting in 45 primary studies included (44 excluded)</li>
+            </ol>
+            
+            <h3>4.4 Primary Studies Included</h3>
             <p>
-                Each included study was assessed using six quality items adapted from prior SLR guidelines.
-                Every item was scored 0–2 and aggregated into a 0–12 total per study.
-                Scores inform interpretation; no study was excluded beyond EC1/EC2 on QA grounds.
+                The final set of 45 primary studies is listed in the bibliography file. Each entry includes full citation details and a unique identifier used in the data extraction sheet.
             </p>
-            <p><a class="btn secondary" href="files/quality_assessment.csv">Download QA sheet</a></p>
+            <p><a class="btn secondary" href="files/acm.bib">Download Bibliography (BibTeX)</a></p>
+            
+            <h3>4.5 Screening Decisions</h3>
+            <p>
+                All screening decisions (include/exclude and reasons) are documented in the screening log XLSX file. Each record includes:
+            </p>
+            <ul>
+                <li>Study ID and bibliographic details</li>
+                <li>Decision at each stage (deduplication, title/abstract, full-text)</li>
+                <li>Exclusion reason (if applicable)</li>
+                <li>Reviewer name</li>
+            </ul>
+            <p><a class="btn secondary" href="files/search strategy.xlsx">Download Screening Log (XLSX)</a></p>
+        </section>
+
+        <!-- ========== 5. DATA EXTRACTION ========== -->
+        <section class="card" id="data-extraction" aria-labelledby="data-extraction-heading">
+            <h2 id="data-extraction-heading">5. Data Extraction</h2>
+            
+            <h3>5.1 Extraction Fields</h3>
+            <p>Data were extracted from the 45 included studies using a standardized form with the following fields:</p>
+            <ul>
+                <li><strong>D1 – Study ID:</strong> Unique identifier (e.g., S01, S02...)</li>
+                <li><strong>D2 – Bibliographic Details:</strong> Authors, title, year, venue</li>
+                <li><strong>D3 – Reuse Method/Approach:</strong> Description of the reuse method or technique presented</li>
+                <li><strong>D4 – Reuse Category:</strong> Classification (e.g., product line, framework-based, runtime planning)</li>
+                <li><strong>D5 – Evaluation Type:</strong> Empirical, case study, simulation, theoretical, or none</li>
+                <li><strong>D6 – Context and Domain:</strong> Application domain or system context (e.g., IoT, robotics, web services)</li>
+            </ul>
+            
+            <h3>5.2 Extraction Process</h3>
+            <p>
+                One researcher extracted data from all studies. A second researcher independently verified a random sample of 20% (9 studies) to ensure consistency. Disagreements were resolved through discussion.
+            </p>
+            
+            <h3>5.3 Data Extraction Sheet</h3>
+            <p>
+                The complete data extraction sheet is available as a CSV file. Each row represents one primary study, and columns correspond to the extraction fields listed above.
+            </p>
+            <p><a class="btn primary" href="files/data_extraction.csv">Download Data Extraction Sheet (CSV)</a></p>
+        </section>
+
+        <!-- ========== 7. REPRODUCIBILITY ========== -->
+        <section class="card" id="reproducibility" aria-labelledby="reproducibility-heading">
+            <h2 id="reproducibility-heading">6. Reproducibility Information</h2>
+            
+            <h3>6.1 Replication Steps</h3>
+            <p>To replicate this systematic literature review, another researcher should:</p>
+            <ol>
+                <li><strong>Review the protocol:</strong> Read the protocol document to understand the research questions, search strategy, and selection criteria</li>
+                <li><strong>Execute database searches:</strong> Run the documented search strings on ACM, IEEE, Scopus, and SEfSAS. Export results in the formats specified</li>
+                <li><strong>Deduplicate records:</strong> Merge search results and remove duplicates based on title and DOI matching</li>
+                <li><strong>Screen titles and abstracts:</strong> Apply inclusion/exclusion criteria to all unique records</li>
+                <li><strong>Assess full texts:</strong> Retrieve and assess full texts of potentially relevant studies against the criteria</li>
+                <li><strong>Extract data:</strong> Use the data extraction form (fields D1–D6) to extract information from included studies</li>
+            </ol>
+            
+            <h3>6.2 Materials Provided</h3>
+            <p>This appendix provides all materials necessary for replication:</p>
+            <ul>
+                <li>Review protocol (PDF)</li>
+                <li>Search strings and database-specific queries</li>
+                <li>Raw search results (via screening log)</li>
+                <li>Screening decisions with reasons</li>
+                <li>Data extraction sheet</li>
+                <li>Bibliography of included studies</li>
+            </ul>
+            
+            <h3>6.3 Deviations and Limitations</h3>
+            <p>
+                Any deviations from the protocol or limitations encountered during the review are documented in the main paper. Researchers attempting replication should be aware of:
+            </p>
+            <ul>
+                <li>Database search interfaces and indexing may change over time</li>
+                <li>Access to certain full-text papers may require institutional subscriptions</li>
+                <li>Subjective judgment is required during screening and data extraction, which may lead to minor variations in replication attempts</li>
+            </ul>
+        </section>
+
+        <!-- ========== 8. EXCLUDED MATERIALS ========== -->
+        <section class="card" id="excluded-materials" aria-labelledby="excluded-materials-heading">
+            <h2 id="excluded-materials-heading">7. Excluded Materials</h2>
+            
+            <h3>7.1 What Is Not Included</h3>
+            <p>The following materials are <strong>not</strong> included in this appendix and are available in the main paper:</p>
+            <ul>
+                <li><strong>Literature review narrative:</strong> Synthesis, discussion, and interpretation of findings</li>
+                <li><strong>Answer to RQ1:</strong> Categorized reuse methods and thematic analysis</li>
+                <li><strong>Comparison with prior SLRs:</strong> Discussion of how this review relates to existing literature</li>
+                <li><strong>Implications for research and practice:</strong> Recommendations and future research directions</li>
+                <li><strong>Threat to validity analysis:</strong> Discussion of potential biases and limitations</li>
+            </ul>
+            
+            <h3>7.2 Why These Are Excluded</h3>
+            <p>
+                This appendix is designed to support <strong>verification and reproducibility</strong> only. Interpretive content, analysis narratives, and synthesis results belong in the main paper to avoid duplication and maintain appropriate academic structure.
+            </p>
+            
+            <h3>7.3 Materials Not Publicly Available</h3>
+            <p>The following materials are <strong>not publicly available</strong> due to access restrictions:</p>
+            <ul>
+                <li><strong>Full-text PDFs of primary studies:</strong> Copyright restrictions prevent redistribution. References and DOI links are provided instead</li>
+                <li><strong>Reviewer notes and discussions:</strong> Internal working documents used during screening and extraction are not included but are available upon request for verification purposes</li>
+            </ul>
+            
+            <h3>7.4 Research Questions Not Addressed</h3>
+            <p>
+                This appendix focuses exclusively on <strong>RQ1</strong> (reuse methods in SASS). If additional research questions were defined in the protocol but are addressed in separate studies, those materials are not included here.
+            </p>
         </section>
     </main>
 
     <footer class="site-footer">
-        <p><strong>Reuse in Self-Adaptive Software Systems</strong></p>
+        <p><strong>Reuse in Self-Adaptive Software Systems — Online Appendix</strong></p>
         <p>Hanna Szalai &amp; Gellért Szalai</p>
-        <p>Hosted on GitHub Pages • <a href="https://github.com/hs223xt/ReuseinSelf-AdaptiveSoftwareSystems">Repository link</a></p>
-        <p>For academic use and transparency.</p>
+        <p>Linnaeus University • Course: 2DV505</p>
+        <p>This appendix follows Kitchenham & Charters (2007) SLR guidelines for transparency and reproducibility.</p>
         <a class="back-to-top" href="#top">Back to top</a>
     </footer>
 
